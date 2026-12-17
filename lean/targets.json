@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000159-B35C-CountableSubgraphsAtSuccessorOfAlephOmega",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "d3bfa1ec0cdacffdf524f5e3b4e9c7c5d0cedefff44d25d1fa3a234a261969e7",
+      "source": {
+        "revision": "01568d92add51365f750e7ffb7bfea6a2d1a3a5f",
+        "path": "README.md",
+        "sha256": "13ae0f5505cedb8967eb8506dcbbb7619e08ab066f0372d672be1a634cf213e8",
+        "authors": [
+          "Paul Erdős",
+          "András Hajnal"
+        ],
+        "locator": "Erdős Problems 918, second question in the statement box. Historical sources are Erdős and Hajnal (1968), Section 3, Problem 1, printed p. 86, and Erdős (1969), Section 2, printed p. 28, second question after “Here we mention only two of the simplest ones.”",
+        "prior_credit": "Erdős and Hajnal posed the related question under GCH in 1968. Erdős restated it in 1969 using an exact subgraph chromatic number. This target uses Bloom’s transcription with a countable upper bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a graph $G$ on exactly $\\aleph_{\\omega+1}$ vertices with $\\chi(G)=\\aleph_1$ such that every subgraph $H$ on exactly $\\aleph_\\omega$ vertices satisfies $\\chi(H)\\leq\\aleph_0$? Here $\\omega$ is the first infinite ordinal, so $\\aleph_{\\omega+1}=(\\aleph_\\omega)^+$.",
+          "title": "Erdős Problem 918, graph coloring at the successor of aleph omega",
+          "value": "This question tests chromatic incompactness at the successor of the singular cardinal aleph omega, with the chromatic number of the full graph fixed at the first uncountable cardinal."
+        },
+        "zh": {
+          "statement": "是否存在图 $G$，恰有 $\\aleph_{\\omega+1}$ 个顶点且色数 $\\chi(G)=\\aleph_1$，使得每个恰有 $\\aleph_\\omega$ 个顶点的子图 $H$ 都满足 $\\chi(H)\\leq\\aleph_0$？ 这里 $\\omega$ 是第一个无限序数，故 $\\aleph_{\\omega+1}=(\\aleph_\\omega)^+$。",
+          "title": "Erdős 第 918 题第二问 阿列夫欧米伽的后继基数上的图染色",
+          "value": "该问题检验奇异基数阿列夫欧米伽的后继基数上的色数非紧致性，并将整图的色数固定为第一不可数基数。"
+        }
+      }
+    }
+  }
 }
